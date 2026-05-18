@@ -6,22 +6,44 @@
 
 ## 🚀 About Me
 
-I'm a Computer and Software Engineering graduate currently on a structured journey to master software development from the ground up. I'm following a comprehensive programming roadmap focused on building strong fundamentals — starting from C++ and problem solving, working through algorithms and data structures, and progressively advancing toward becoming a well-rounded software developer.
+I'm a Computer and Software Engineering graduate currently on a structured journey to master software development from the ground up. I'm following a comprehensive programming roadmap designed to build real, solid foundations — not just learn syntax, but truly understand how software works from the inside out.
 
-My goal is to build real, solid programming skills — not just learn syntax, but truly understand how software works from the inside out.
+The goal of this roadmap is to become a **Fullstack Desktop Developer**, then a **Backend Developer**, with the ability to specialize in Web or Mobile development.
 
 ---
 
-## 🗺️ Current Journey
+## 🗺️ Current Progress
 
-I'm currently working through a structured roadmap that covers:
+The roadmap consists of 24 courses across multiple stages. Here's where I am:
 
-- ✅ C++ Fundamentals
-- ✅ Algorithms & Problem Solving — Level 1
-- ✅ Algorithms & Problem Solving — Level 2
-- ✅ C++ Level 2 (OOP, advanced concepts)
-- ✅ Algorithms & Problem Solving — Level 3
-- 🔄 Continuing toward Data Structures, Databases, and beyond
+**🔵 Stage 1 — Foundations (Courses 1–13)**
+| # | Course | Status |
+|---|--------|--------|
+| 01 | Foundations Level 1 | ✅ Done |
+| 02 | Algorithms Level 1 | ✅ Done |
+| 03 | C++ Level 1 | ✅ Done |
+| 04 | Advanced Solutions for Algorithms Level 1 | ✅ Done |
+| 05 | Algorithms Level 2 | ✅ Done |
+| 06 | C++ Level 2 | ✅ Done |
+| 07 | Algorithms Level 3 | ✅ Done |
+| 08 | Algorithms Level 4 | 🔄 In Progress |
+| 09 | Foundations Level 2 | ⏳ Upcoming |
+| 10 | OOP Level 1 | ⏳ Upcoming |
+| 11 | OOP Level 2 | ⏳ Upcoming |
+| 12 | Data Structures Level 1 | ⏳ Upcoming |
+| 13 | Algorithms Level 5 | ⏳ Upcoming |
+
+**🟡 Stage 2 — Backend Foundations (Courses 14–21)**
+
+C#, SQL Databases, OOP in C#, Full Project in C#, T-SQL
+
+**🟠 Stage 3 — Connect Backend to Frontend (Courses 19–21)**
+
+RESTful API on .NET Core
+
+**🔵 Stage 4 — Advanced (Courses 22–24)**
+
+Data Structures Level 2, Algorithms Level 6, Windows Services
 
 ---
 
@@ -47,16 +69,6 @@ I'm currently working through a structured roadmap that covers:
 
 ---
 
-## 🎓 Education & Certifications
-
-- 🎓 B.Sc. Computer & Software Engineering — Misr University for Science and Technology (Very Good)
-- 📜 IELTS — Overall Band 6.5
-- 📜 Python Programmer Bootcamp — 365DataScience
-- 📜 Git & GitHub — 365DataScience
-- 📜 Intro to Machine Learning — Kaggle
-- 📜 Junior Cybersecurity Training — Banhawi Security Academy
-
----
 
 ## 📫 Connect with Me
 
